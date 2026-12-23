@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Toast a soft sesame bun; sear a thin salted beef patty, melt a slice "
-    "of American cheese over it, stack with pickles, diced onion, ketchup "
-    "and mustard, cap and serve hot."
+    "Toast a soft plain bun; sear thin 45g beef patty 60s/side, salt, "
+    "melt American cheese glossy; top with 2 pickles, 1 tsp diced "
+    "onion, ketchup, mustard; cap hot."
 )
 
 os.makedirs("/output", exist_ok=True)
